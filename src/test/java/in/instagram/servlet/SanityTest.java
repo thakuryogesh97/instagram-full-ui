@@ -1,0 +1,1 @@
+package in.instagram.servlet; import org.junit.Test; public class SanityTest{ @Test public void test(){ assert true; } }
